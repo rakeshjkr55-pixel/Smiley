@@ -236,7 +236,7 @@ function downloadImage() {
 
 
 ## OUTPUT
-<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/62cd0632-a938-4811-bd7b-3e72bd787cca" />
+<img width="800" height="450" alt="image" src="https://github.com/user-attachments/assets/deb23b00-a95f-4cd9-bbc5-7ec68be936c0" />
 
 
 
