@@ -98,8 +98,9 @@ document.getElementById("clear").addEventListener("click", function() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
 });
 
+
 document.getElementById("erase").addEventListener("click", function() {
     erasing = !erasing;
-    
+
     this.textContent = erasing ? "Stop Erasing" : "Eraser";
 });
